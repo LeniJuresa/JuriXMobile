@@ -4,7 +4,11 @@ const routes = [
     component: () => import('@/layouts/MainLayout.vue'),
     children: [
       { path: '', component: () => import('@/pages/IndexPage.vue') },
-      { path: 'second', component: () => import('@/pages/SecondPage.vue') }
+      { path: 'second', component: () => import('@/pages/SecondPage.vue') },
+      { path: 'rezervacija', component: () => import('@/pages/rezervacija.vue') },
+      { path: 'pristup', component: () => import('@/pages/pristup.vue') },
+      { path: 'ProfilOsoba', component: () => import('@/pages/ProfilOsoba.vue') },
+      { path: 'ProfilAutomobil', component: () => import('@/pages/ProfilAutomobil.vue') }
     ]
   },
 
