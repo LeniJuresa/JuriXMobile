@@ -39,7 +39,6 @@ import { ref } from "vue";
 
 const password = ref("");
 const isPwd = ref(true);
-
 const email = ref("");
 
 function prijava() {

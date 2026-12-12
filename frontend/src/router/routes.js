@@ -3,7 +3,7 @@ const routes = [
     path: "/",
     component: () => import("@/layouts/MainLayout.vue"),
     children: [
-      { path: "", component: () => import("@/pages/IndexPage.vue") },
+      { path: "/", component: () => import("@/pages/IndexPage.vue") },
       {
         path: "rezervacija",
         component: () => import("@/pages/rezervacija.vue"),
@@ -15,8 +15,12 @@ const routes = [
       },
       { path: "prijava", component: () => import("@/pages/prijava.vue") },
       {
-        path: "registracija",
-        component: () => import("@/pages/registracija.vue"),
+        path: "registracija_o",
+        component: () => import("@/pages/registracija_osoba.vue"),
+      },
+      {
+        path: "registracija_v",
+        component: () => import("@/pages/registracija_vozila.vue"),
       },
       {
         path: "ProfilAutomobil",
