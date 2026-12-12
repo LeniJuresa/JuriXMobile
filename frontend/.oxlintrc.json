@@ -9,7 +9,7 @@
     "src-cordova/",
     "src-capacitor/"
   ],
-
+  
   "options": {
     "maxWarnings": 10
   },
