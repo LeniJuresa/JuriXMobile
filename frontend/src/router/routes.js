@@ -20,7 +20,7 @@ const routes = [
       },
       {
         path: "registracija_v",
-        component: () => import("@/pages/registracija_vozila.vue"),
+        component: () => import("@/pages/Registracija_vozila.vue"),
       },
       {
         path: "ProfilAutomobil",

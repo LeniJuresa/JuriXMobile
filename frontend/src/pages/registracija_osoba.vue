@@ -110,7 +110,7 @@ const ime = ref("");
 const prezime = ref("");
 const date = ref("");
 
-const pozivniBroj = ref("+385");
+const pozivniBroj = ref("+385"); 
 const lokalniBroj = ref("");
 
 function ocistiBroj(val) {
